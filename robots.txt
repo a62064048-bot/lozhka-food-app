@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a62064048-bot.github.io/lozhka-food-app/sitemap.xml
